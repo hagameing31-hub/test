@@ -1,0 +1,385 @@
+/*Sweetalert*/
+.swal2-toast {
+    min-height: 50px !important;
+    font-size: inherit !important;
+    border-radius: .8rem !important;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; 
+    padding-top: 8px !important;
+    padding-bottom: 0 !important;
+}
+.swal2-title {
+    font-size: 16px !important;
+}
+/*End_Sweetalert*/
+
+/*LOADING*/
+.ndh-wrapper {
+    display: none; /* Ẩn mặc định */
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 9999;
+    width: 100%;
+    height: 100%;
+    opacity: 0.75;
+}
+
+.ajax-loader {
+    width: 50px;
+    aspect-ratio: 1.154;
+    position: relative;
+    background: conic-gradient(from 120deg at 50% 64%, #0000, var(--theme-default) 1deg 120deg, #0000 121deg);
+    animation: l27-0 1.5s infinite cubic-bezier(0.3,1,0,1);
+    z-index: 99999;
+}
+
+.ajax-loader:after,
+.ajax-loader:before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: inherit;
+    transform-origin: 50% 66%;
+    animation: l27-1 1.5s infinite;
+}
+
+.ajax-loader:after {
+    --s: -1;
+}
+
+@keyframes l27-0 {
+    0%, 30% { transform: rotate(0); }
+    70% { transform: rotate(120deg); }
+    70.01%, 100% { transform: rotate(360deg); }
+}
+
+@keyframes l27-1 {
+    0% { transform: rotate(calc(var(--s,1) * 120deg)) translate(0); }
+    30%, 70% { transform: rotate(calc(var(--s,1) * 120deg)) translate(calc(var(--s,1) * -5px), 10px); }
+    100% { transform: rotate(calc(var(--s,1) * 120deg)) translate(0); }
+}
+
+/*END_LOADING*/
+
+/*QRCODE*/
+.info-orc-qr {
+    padding: 40px 20px;
+    background-image: url('https://tuongtacsale.com/payment/qrcode-bg-2.png');
+    background-color: #0144db;
+    border-radius: 8px;
+    position: relative;
+}
+
+.info-qr-title {
+    text-align: center;
+    font-weight: bold;
+    color: #fff;
+    font-size: 24px;
+}
+
+.info-qr-note {
+    max-width: 80%;
+    margin: 0 auto;
+    color: #fff;
+    text-align: center;
+}
+
+.qrcode_scan_container {
+    margin-top: 10px;
+    padding: 15px;
+    background-color: white;
+    width: 280px;
+    border-radius: 15px;
+    margin: 0 auto;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.qrcode_scan {
+    width: 250px;
+    height: 250px;
+    margin: 0 auto;
+    overflow: hidden;
+    background-color: white;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.qrcode_gradient {
+    position: absolute;
+    opacity: .6;
+    width: 98%;
+    height: 98%;
+    top: 1%;
+    left: 1%;
+    z-index: 6;
+    transform: translate3d(0, -110%, 0);
+    animation: QRCodeScan 3s infinite cubic-bezier(.45, .03, .81, .63);
+}
+
+.qrcode_image {
+    width: 100%;
+}
+
+.qrcode_image img {
+    width: 100%;
+}
+
+.image-qr-code {
+    border-radius: 12px;
+    width: 350px;
+    padding: 10px;
+    box-shadow: 0 2px 16px 2px rgba(0, 0, 0, .1);
+    background-color: #fff;
+}
+
+.main_loader.main_loader_home.main_loader_qrcode_img {
+    position: absolute;
+    height: 100%;
+    border-radius: 5px;
+}
+
+.main_loader {
+    position: absolute;
+    z-index: 99999;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255,255,255,0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 10px;
+}
+
+.main_loader .spinner {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 3px solid #555;
+    border-top-color: #fff;
+    animation: spin 0.8s ease-in-out infinite;
+}
+
+@keyframes QRCodeScan {
+    0% {
+        transform: translate3d(0, -110%, 0);
+    }
+    90% {
+        transform: translate3d(0, 30%, 0);
+    }
+    100% {
+        transform: translate3d(0, 30%, 0);
+    }
+}
+
+/*End_QRCODE*/
+
+/*ALERT*/
+.alert {
+    --bs-alert-bg: transparent;
+    --bs-alert-padding-x: 1rem;
+    --bs-alert-padding-y: 1rem;
+    --bs-alert-margin-bottom: 1rem;
+    --bs-alert-color: inherit;
+    --bs-alert-border-color: transparent;
+    --bs-alert-border: 1px solid var(--bs-alert-border-color);
+    --bs-alert-border-radius: 0.75rem;
+    --bs-alert-link-color: inherit;
+    font-weight: 700 !important;
+
+    position: relative;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    color: inherit;
+    background-color: transparent;
+    border: 1px solid transparent;
+    border-radius: 0.75rem;
+}
+  
+.alert-primary {
+    background-color: #f0f2ff !important;
+    border-color: #f0f2ff !important;
+    color: #7888fc
+}
+
+.alert-secondary {
+background-color: #f3f6f9 !important;
+border-color: #f3f6f9 !important;
+color: #7e8299
+}
+
+.alert-success {
+background-color: #d3fbf9 !important;
+border-color: #d3fbf9 !important;
+color: #6bcac2
+}
+
+.alert-info {
+background-color: #efe8ff !important;
+border-color: #efe8ff !important;
+color: #9c6efc
+}
+
+.alert-warning {
+background-color: #fff5e0 !important;
+border-color: #fff5e0 !important;
+color: #ffaf0f
+}
+
+.alert-danger {
+background-color: #fad7dd !important;
+border-color: #fad7dd !important;
+color: #ee6e83 !important;
+}
+
+.alert-dark {
+--bs-alert-color: #0e111e !important;
+--bs-alert-bg: #d1d2d6 !important;
+--bs-alert-border-color: #babbc2 !important;
+}
+
+.alert-dark .alert-link {
+color: #0b0e18 !important;
+}
+/*End_ALERT*/
+
+/*Services*/
+.select-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 5px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s;
+    position: relative;
+    background: #fff;
+    color: #000;
+}
+
+.select-item.active-select {
+    border: 2px solid var(--theme-default) !important;
+}
+
+[data-bs-theme="dark"] .select-item {
+    background: var(--light-bg);
+    color: var(--bs-body-color);
+    border: 2px solid var(--bs-border-color);
+}
+
+[data-bs-theme="dark"] .select-item.active-select {
+    border: 2px solid var(--theme-default) !important;
+    box-shadow: 0 0 8px var(--theme-default);
+}
+
+.select-item h6 {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.select-check-icon,
+.select-checkmark-img {
+    display: none;
+    position: absolute;
+}
+
+.select-check-icon {
+    color: rgb(255, 255, 255);
+    top: 1px;
+    right: 4px;
+    z-index: 1;
+}
+
+.select-checkmark-img {
+    top: 0;
+    right: 0;
+    width: 30px;
+    border-radius: 0 6px 0 0;
+}
+
+.select-item.active-select .select-check-icon,
+.select-item.active-select .select-checkmark-img {
+    display: block;
+}
+
+.slider-value {
+    font-weight: bold;
+    color: #007bff;
+}
+
+
+.text-truncate {
+    max-width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    display: block;
+}
+
+
+/*LOADING*/
+.ajax-wrapper {
+    display: none; /* Ẩn mặc định */
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: black;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 9999;
+    width: 100%;
+    height: 100%;
+    opacity: 0.75;
+}
+
+
+.ajax-loader {
+    width: 50px;
+    aspect-ratio: 1.154;
+    position: relative;
+    background: conic-gradient(from 120deg at 50% 64%, #0000, var(--theme-default) 1deg 120deg, #0000 121deg);
+    animation: l27-0 1.5s infinite cubic-bezier(0.3,1,0,1);
+    z-index: 99999;
+}
+
+.ajax-loader:after,
+.ajax-loader:before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: inherit;
+    transform-origin: 50% 66%;
+    animation: l27-1 1.5s infinite;
+}
+
+.ajax-loader:after {
+    --s: -1;
+}
+
+@keyframes l27-0 {
+    0%, 30% { transform: rotate(0); }
+    70% { transform: rotate(120deg); }
+    70.01%, 100% { transform: rotate(360deg); }
+}
+
+@keyframes l27-1 {
+    0% { transform: rotate(calc(var(--s,1) * 120deg)) translate(0); }
+    30%, 70% { transform: rotate(calc(var(--s,1) * 120deg)) translate(calc(var(--s,1) * -5px), 10px); }
+    100% { transform: rotate(calc(var(--s,1) * 120deg)) translate(0); }
+}
+
+/*END_LOADING*/

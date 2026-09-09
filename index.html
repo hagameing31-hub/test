@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>trang Cá Nhân</title>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Particles Background -->
+    <div id="particles-js"></div>
+
+    <!-- Background glowing orbs -->
+    <div class="bg-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <!-- Animated Welcome Component -->
+    <div class="hero-container">
+        <h1 class="glitch" data-text="Welcome">Welcome</h1>
+        <p class="subtitle">To My Personal Space</p>
+
+        <form id="enter-form">
+            <!-- the husky guards -->
+            <div class="fox-container">
+                <svg class="fox" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <path class="paws" d="M30 80 Q 40 90, 50 80 T 70 80" fill="transparent" stroke="#ff8c00"
+                        stroke-width="4" stroke-linecap="round" />
+                    <circle cx="40" cy="50" r="4" fill="#fff" />
+                    <circle cx="60" cy="50" r="4" fill="#fff" />
+                    <path d="M45 60 Q 50 65, 55 60" fill="transparent" stroke="#fff" stroke-width="2" />
+                    <polygon points="20,20 40,40 30,50" fill="#ff8c00" />
+                    <polygon points="80,20 60,40 70,50" fill="#ff8c00" />
+                </svg>
+            </div>
+
+            <!-- Sign in is a door -->
+            <button class="btn doorbtn" type="submit">
+                <span class="doorbtn__label">Enter</span>
+                <span class="dooric">
+                    <span class="dooric__frame"></span>
+                    <span class="dooric__panel">
+                        <span class="dooric__glow"></span>
+                    </span>
+                    <span class="dooric__person">
+                        <svg class="stickman" viewBox="0 0 50 100" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Head -->
+                            <circle cx="25" cy="15" r="10" fill="none" stroke="currentColor" stroke-width="4" />
+                            <!-- Body -->
+                            <line x1="25" y1="25" x2="25" y2="60" stroke="currentColor" stroke-width="4"
+                                stroke-linecap="round" />
+                            <!-- Arms -->
+                            <line class="arm--front" x1="25" y1="35" x2="10" y2="55" stroke="currentColor"
+                                stroke-width="4" stroke-linecap="round" />
+                            <line class="arm--back" x1="25" y1="35" x2="40" y2="55" stroke="currentColor"
+                                stroke-width="4" stroke-linecap="round" />
+                            <!-- Legs -->
+                            <line class="leg--front" x1="25" y1="60" x2="15" y2="95" stroke="currentColor"
+                                stroke-width="4" stroke-linecap="round" />
+                            <line class="leg--back" x1="25" y1="60" x2="35" y2="95" stroke="currentColor"
+                                stroke-width="4" stroke-linecap="round" />
+                        </svg>
+                    </span>
+                </span>
+            </button>
+        </form>
+    </div>
+
+    <!-- Main Profile Content (Hidden initially) -->
+    <main id="profile-content" class="hidden">
+        <div class="portfolio-container">
+            <!-- Cột trái: Thông tin cá nhân -->
+            <div class="profile-card">
+                <div class="avatar-wrapper sparkle-effect">
+                    <!-- Using the provided avatar image -->
+                    <img src="advd.jpg" alt="Logo" class="avatar">
+                </div>
+                <h1 class="name">Lê Bá Hùng Anh</h1>
+                <p class="title">Sinh viên K77 - Hệ thống Thông tin</p>
+
+                <div class="social-grid">
+                    <a href="https://www.facebook.com/hunganh230927?locale=vi_VN" target="_blank"
+                        class="social-btn sparkle-effect">
+                        <img src="public/modules/images/platforms/facebook.gif" alt="Facebook" class="social-icon">
+                        Facebook
+                    </a>
+                    <a href="sms:0942231599" class="social-btn sparkle-effect">
+                        <i class="fa-solid fa-comment-sms social-icon-fa"></i> SMS
+                    </a>
+                    <a href="https://www.tiktok.com/@ryross36" target="_blank" class="social-btn sparkle-effect">
+                        <img src="public/public/modules/images/platforms/tiktok.gif" alt="TikTok" class="social-icon"> TikTok
+                    </a>
+                    <a href="https://zalo.me/0942231599" target="_blank" class="social-btn sparkle-effect">
+                        <img src="public/modules/images/platforms/zalo.gif" alt="Zalo" class="social-icon"> Zalo
+                    </a>
+                    <a href="https://www.instagram.com/anh_samaa/?hl=vi" target="_blank"
+                        class="social-btn sparkle-effect">
+                        <img src="public/modules/images/platforms/instagram.gif" alt="Instagram" class="social-icon">
+                        Instagram
+                    </a>
+                    <a href="https://x.com/AnhLester" target="_blank" class="social-btn sparkle-effect">
+                        <img src="public/modules/images/platforms/twitter.gif" alt="X" class="social-icon"> X
+                    </a>
+                    <a href="#" class="social-btn full-width sparkle-effect">
+                        <i class="fa-brands fa-telegram social-icon-fa"></i> Telegram
+                    </a>
+                </div>
+
+                <div class="action-buttons">
+                    <a href="mailto:hagameing31@gmail.com" class="action-btn btn-email sparkle-effect">
+                        <i class="fa-solid fa-envelope"></i> Gửi Email
+                    </a>
+                    <a href="#" class="action-btn btn-cv sparkle-effect">
+                        <i class="fa-solid fa-file-pdf"></i> Tải CV
+                    </a>
+                </div>
+
+                <!-- Music Player -->
+                <div class="music-player card-inner-block">
+                    <div class="custom-player">
+                        <div class="player-header">
+                        <img src="public/public/modules/images/icon/download.jpg" alt="Cover" class="cover-art" id="cover-art-img">
+                        <div class="track-info">
+                                <h3 id="track-title">Chưa có bài hát</h3>
+                                <p id="track-artist">Tải nhạc vào thư mục public/audio</p>
+                            </div>
+                        </div>
+                        <div class="player-controls">
+                            <button id="prev-btn" class="ctrl-btn"><i class="fa-solid fa-backward-step"></i></button>
+                            <button id="play-btn" class="ctrl-btn play-pause"><i class="fa-solid fa-play"></i></button>
+                            <button id="next-btn" class="ctrl-btn"><i class="fa-solid fa-forward-step"></i></button>
+                        </div>
+                        <div class="progress-container">
+                            <span id="current-time">0:00</span>
+                            <div class="progress-bar-bg" id="progress-container">
+                                <div class="progress-bar" id="progress"></div>
+                            </div>
+                            <span id="total-time">0:00</span>
+                        </div>
+                        <audio id="audio-element"></audio>
+                    </div>
+                    
+                </div>
+            </div>
+
+            <!-- Cột phải: Về tôi & Chuyên môn -->
+            <div class="right-column">
+                <div class="card about-card">
+                    <h2>Hùng Anh</h2>
+                    <p>Tôi là một sinh viên chuyên ngành Hệ thống Thông tin với đam mê sâu sắc về phát triển phần mềm và
+                        phân tích nghiệp vụ. Mình luôn nỗ lực học hỏi để tạo ra những sản phẩm web có hiệu suất cao,
+                        giao diện tối ưu và mang lại giá trị thực tế cho doanh nghiệp. Hiện đang là sinh viên K77 tại
+                        Trường Đại học Công nghệ Giao thông Vận tải.</p>
+                </div>
+
+                <div class="card skills-card">
+                    <h2>Chuyên môn</h2>
+                    <div class="skills-progress-container">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span><i class="fa-solid fa-database"></i> Cơ sở dữ liệu (SQL)</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span><i class="fa-solid fa-chart-line"></i> Phân tích nghiệp vụ (BA)</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span><i class="fa-solid fa-code"></i> Phát triển Web</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span><i class="fa-solid fa-sitemap"></i> Mô hình hóa (UML, BPMN)</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-progress="80"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card timeline-card">
+                    <h2>Hành trình</h2>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">2026</div>
+                            <div class="timeline-content">
+                                <h3>Hệ thống Ngân hàng Core Banking</h3>
+                                <p>Nhóm trưởng dự án môn học. Tham gia thiết kế hệ thống, phân tích kiến trúc dữ liệu và
+                                    điều phối công việc nhóm.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-date">2026</div>
+                            <div class="timeline-content">
+                                <h3>Sinh viên tại UTT</h3>
+                                <p>Bắt đầu theo học chuyên ngành Hệ thống Thông tin (K77) tại Trường Đại học Công nghệ
+                                    Giao thông Vận tải.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card projects-card">
+                    <h2>Dự án tiêu biểu</h2>
+                    <div class="project-list">
+                        <div class="project-item">
+                            <div class="project-icon"><i class="fa-solid fa-building-columns"></i></div>
+                            <div class="project-info">
+                                <h3>Hệ thống Ngân hàng Cá nhân</h3>
+                                <p>Đồ án phân tích thiết kế hệ thống nghiệp vụ (Core Banking). Áp dụng phân tích thiết
+                                    kế luồng giao dịch, quản lý tài khoản và bảo mật dùng riêng cho ngân hàng.</p>
+                                <a href="#" class="project-link"><i class="fa-brands fa-github"></i> Xem chi tiết</a>
+                            </div>
+                        </div>
+                        <div class="project-item">
+                            <div class="project-icon"><i class="fa-solid fa-newspaper"></i></div>
+                            <div class="project-info">
+                                <h3>Website Tin tức Công nghệ</h3>
+                                <p>Xây dựng giao diện frontend với HTML/CSS/JS, thiết kế kiến trúc thông tin rõ ràng,
+                                    tối ưu hóa trải nghiệm người dùng và responsive cho mobile.</p>
+                                <a href="#" class="project-link"><i class="fa-solid fa-link"></i> Xem Demo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
