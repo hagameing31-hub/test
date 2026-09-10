@@ -200,6 +200,7 @@ function loadTrack(index) {
 function playTrack() {
     isPlaying = true;
     playBtn.innerHTML = '<i class="fa-solid fa-pause"></i>';
+    coverArtImg.classList.add('is-playing');
     audioElement.play().catch(e => console.log('Wait for user interaction to play audio.'));
 }
 
@@ -207,6 +208,7 @@ function playTrack() {
 function pauseTrack() {
     isPlaying = false;
     playBtn.innerHTML = '<i class="fa-solid fa-play"></i>';
+    coverArtImg.classList.remove('is-playing');
     audioElement.pause();
 }
 
